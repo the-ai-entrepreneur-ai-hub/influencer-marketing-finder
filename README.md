@@ -2,7 +2,7 @@
 
 > Find micro-influencers across Instagram, TikTok, YouTube with real names, follower counts, bios, and contact emails. $0.01 per profile.
 
-[![Try on Apify](https://img.shields.io/badge/Try_on-Apify_Store-00C7B7?style=for-the-badge&logo=apify)](https://apify.com/george.the.developer/influencer-marketing-intel)
+[![Try on Apify](https://img.shields.io/badge/Try_on-Apify_Store-00C7B7?style=for-the-badge&logo=apify)](https://apify.com/george.the.developer/influencer-marketing-intel?fpr=bbquoh)
 [![Users](https://img.shields.io/badge/users-32+-orange?style=for-the-badge)]()
 [![Price](https://img.shields.io/badge/price-$0.01%2Fprofile-green?style=for-the-badge)]()
 
@@ -185,7 +185,7 @@ Free tier available on Apify. No credit card required.
 
 ### Apify Console
 
-1. Go to [Influencer Marketing Intel](https://apify.com/george.the.developer/influencer-marketing-intel)
+1. Go to [Influencer Marketing Intel](https://apify.com/george.the.developer/influencer-marketing-intel?fpr=bbquoh)
 2. Click **Try for free**
 3. Set your niche and platform
 4. Click **Start**
@@ -247,30 +247,30 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
 
 **适用场景：** 品牌营销、网红数据库建设、竞争分析、市场调研
 
-[在Apify商店免费试用 >>>](https://apify.com/george.the.developer/influencer-marketing-intel)
+[在Apify商店免费试用 >>>](https://apify.com/george.the.developer/influencer-marketing-intel?fpr=bbquoh)
 
 ---
 
 ## Related Actors
 
-More tools by [George The Developer](https://apify.com/george.the.developer):
+More tools by [George The Developer](https://apify.com/george.the.developer?fpr=bbquoh):
 
-- [Google Maps Lead Intel](https://apify.com/george.the.developer/google-maps-lead-intel) - Complete lead generation with email validation and scoring
-- [AI Content Detector](https://apify.com/george.the.developer/ai-content-detector) - Detect AI generated text with hybrid analysis
-- [LinkedIn Employee Scraper](https://apify.com/george.the.developer/linkedin-company-employees-scraper) - Employee data without login
-- [Sentiment Analysis API](https://apify.com/george.the.developer/sentiment-analysis-api) - Multilingual sentiment with emotion detection
-- [Email Validator API](https://apify.com/george.the.developer/email-validator-api) - SMTP verification and disposable detection
+- [Google Maps Lead Intel](https://apify.com/george.the.developer/google-maps-lead-intel?fpr=bbquoh) - Complete lead generation with email validation and scoring
+- [AI Content Detector](https://apify.com/george.the.developer/ai-content-detector?fpr=bbquoh) - Detect AI generated text with hybrid analysis
+- [LinkedIn Employee Scraper](https://apify.com/george.the.developer/linkedin-company-employees-scraper?fpr=bbquoh) - Employee data without login
+- [Sentiment Analysis API](https://apify.com/george.the.developer/sentiment-analysis-api?fpr=bbquoh) - Multilingual sentiment with emotion detection
+- [Email Validator API](https://apify.com/george.the.developer/email-validator-api?fpr=bbquoh) - SMTP verification and disposable detection
 
-[View all 57 actors >>>](https://apify.com/george.the.developer)
+[View all 57 actors >>>](https://apify.com/george.the.developer?fpr=bbquoh)
 
 ---
 
 ## Support
 
-- **Apify Store**: [influencer-marketing-intel](https://apify.com/george.the.developer/influencer-marketing-intel)
+- **Apify Store**: [influencer-marketing-intel](https://apify.com/george.the.developer/influencer-marketing-intel?fpr=bbquoh)
 - **Issues**: [Report a bug](https://github.com/the-ai-entrepreneur-ai-hub/influencer-marketing-finder/issues)
 - **X/Twitter**: [@ai_in_it](https://x.com/ai_in_it)
 
 ---
 
-MIT License. Built by [George The Developer](https://apify.com/george.the.developer).
+MIT License. Built by [George The Developer](https://apify.com/george.the.developer?fpr=bbquoh).
